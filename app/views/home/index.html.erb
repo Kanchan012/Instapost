@@ -1,0 +1,8 @@
+<h1 classname = "font-bold text-2xl italic">Welcome to Instapost</h1>
+<% if current_user %>
+  Logged in as <%= current_user.email %>
+  <%= button_to "Logout", logout_path, method: :delete %>
+<% else %>
+  <%= link_to "Login", login_path %>
+  <%= link_to "Sign up", signup_path %>
+<% end %>

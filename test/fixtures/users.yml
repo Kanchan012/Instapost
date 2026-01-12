@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  email: MyString
+  password_digest: $2a$12$kR.GY9nkLLA50ajySnrOuOYGzTrDYV/kwuodomJobhQLbJRqUCnhG  # Generated with BCrypt::Password.create("secret")
+
+two:
+  email: MyString
+  password_digest: $2a$12$4zw42NTVJwifqDFIp20OAeP0hhQVcagS0TRsweliHUlvNCC.zpNwe  # Generated with BCrypt::Password.create("secret")
