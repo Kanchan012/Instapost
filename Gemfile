@@ -24,7 +24,7 @@ gem 'acts_as_votable', '~> 0.14.0'
 # Gemfile
 gem "tailwindcss-rails"
 
-gem 'bcrypt', '~> 3.1', '>= 3.1.20'
+gem 'bcrypt', '~> 3.1'
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 gem 'simple_form', '~> 5.3'
